@@ -1,120 +1,130 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00d4ff&height=220&section=header&text=RAKTIM%20CHATTARAJ&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=B.Tech%20CSE%20Student%20%7C%20Aspiring%20Developer&descAlignY=55&descSize=16"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Raktim Chattaraj — B.Tech CSE Student" width="100%" src="./assets/banner-light.svg">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;B.Tech+CSE+Student;Exploring+AI+and+Machine+Learning;Code+Learn+Innovate"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=670&amp;lines=Learning+to+build+meaningful+software;Exploring+AI+%26+Machine+Learning;Creating+real-world+solutions" alt="Learning to build meaningful software, AI and real-world solutions" />
 
-<br>
+<a href="https://raktimchattaraj.github.io/"><img alt="PORTFOLIO" src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a> <a href="./assets/Raktim_Chattaraj_Final_CV.pdf"><img alt="VIEW CV" src="https://img.shields.io/badge/VIEW_CV-DB2777?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white" /></a> <a href="https://raw.githubusercontent.com/raktimchattaraj/raktimchattaraj/main/assets/Raktim_Chattaraj_Final_CV.pdf"><img alt="DOWNLOAD CV" src="https://img.shields.io/badge/DOWNLOAD_CV-0D9488?style=for-the-badge&amp;logo=files&amp;logoColor=white" /></a> <a href="https://www.linkedin.com/in/raktim-chattaraj-6189923a9"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
 
-<a href="https://www.linkedin.com/in/raktim-chattaraj-6189923a9">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/raktimchattaraj">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[English](https://github.com/raktimchattaraj) · [বাংলা](./README.bn.md) · [हिन्दी](./README.hi.md)
 
-<img src="https://komarev.com/ghpvc/?username=raktimchattaraj&style=for-the-badge&color=blue"/>
+[![Profile views](https://komarev.com/ghpvc/?username=raktimchattaraj&color=blueviolet&style=flat-square)](https://github.com/raktimchattaraj) [![GitHub followers](https://img.shields.io/github/followers/raktimchattaraj?style=flat-square&color=0D9488&logo=github)](https://github.com/raktimchattaraj?tab=followers)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About me
 
-Hi! I'm **Raktim Chattaraj**, a B.Tech Computer Science and Engineering student from West Bengal, India.
+<img align="right" src="./assets/portrait.jpg" alt="Raktim Chattaraj" width="125">
 
-- 🎓 Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Learning Programming and Web Development
-- 🚀 Building real-world projects
-- 📚 Passionate about technology and innovation
+Hi, I'm **Raktim Chattaraj**, a first-year B.Tech CSE student from West Bengal, India. I'm learning programming and web development, exploring AI and machine learning, and building practical projects with my classmates.
 
----
+My goal is to become a skilled software developer and build useful technology.
 
-## 🎓 Education
+<br clear="both">
 
-| Qualification | Year | Score |
+## 🎓 Education & campus
+
+<div align="center">
+
+<a href="https://www.surtech.edu.in/photo-gallery.php"><img width="95%" src="https://www.surtech.edu.in/images/gallery/new-photo/campus/6.jpg" alt="SurTech college campus and sports field" /></a>
+
+**Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex · JIS Group, Kolkata**
+
+<sub><a href="https://www.surtech.edu.in/photo-gallery.php">Campus photograph: official SurTech photo gallery</a></sub>
+
+</div>
+
+| Qualification | Institution | Year / result |
 |---|---|---|
-| Madhyamik | 2022 | 84% |
-| Higher Secondary (Science) | 2024 | 76.20% |
-| B.Tech CSE | Pursuing | — |
+| B.Tech CSE | SurTech (JIS Group) | Pursuing |
+| Higher Secondary (Science) | Labpur Jadablal High School | 2024 · 76.20% |
+| Madhyamik | Jamna Dhrubabati Nr High School | 2022 · 84% |
 
 ---
 
-## 💻 Technologies I'm Learning
+## ⚡ Technology I'm learning
 
-### Programming Languages
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java"/>
+**Programming**
 
-### Web Development
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,python,java&amp;theme=dark"><img alt="c · cpp · python · java" src="https://skillicons.dev/icons?i=c,cpp,python,java&amp;theme=light"></picture>
 
-<img src="https://skillicons.dev/icons?i=html,css,js"/>
+**Web development**
 
-### Development Tools
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js&amp;theme=dark"><img alt="html · css · js" src="https://skillicons.dev/icons?i=html,css,js&amp;theme=light"></picture>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase"/>
+**Tools explored**
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,firebase&amp;theme=dark"><img alt="git · github · vscode · firebase" src="https://skillicons.dev/icons?i=git,github,vscode,firebase&amp;theme=light"></picture>
 
-## 🧠 Areas of Interest
+<img alt="ARTIFICIAL INTELLIGENCE" src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-7C3AED?style=for-the-badge" /> <img alt="MACHINE LEARNING" src="https://img.shields.io/badge/MACHINE_LEARNING-0D9488?style=for-the-badge" /> <img alt="PROBLEM SOLVING" src="https://img.shields.io/badge/PROBLEM_SOLVING-EA580C?style=for-the-badge" />
 
-- Artificial Intelligence
-- Machine Learning
-- Software Development
-- Web Development
-- Data Structures and Algorithms
-- Problem Solving
+</div>
 
----
+## 🚀 Featured projects
 
-## 🚀 Featured Projects
-
-### 🛡️ Suraksha — Your Digital Safety Companion
-
-A digital safety application designed to solve everyday real-world problems.
-
-[🌐 Live Demo](https://suraksha-your-digital-safety-companion-1026946742349.asia-southeast1.run.app)
-
-### 🔍 Fake News Detection
-
-A college project focused on news verification and identifying misinformation.
-
----
+<table>
+<tr>
+<td width="50%" valign="top"><h3>🛡️ Suraksha</h3><p>Team-built digital safety companion: suspicious links, emergency assistance and accessibility.</p><a href="https://suraksha-your-digital-safety-companion-1026946742349.asia-southeast1.run.app">↗ Open live demo</a></td>
+<td width="50%" valign="top"><h3>🔎 Fake News Detection</h3><p>Academic project exploring news verification, source checking and multilingual search.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>⛑️ AI Mine Safety & Rescue System</h3><p>Repository exploring mine safety and rescue technology.</p><a href="https://github.com/raktimchattaraj/AI-mine-safety-rescue-system">↗ View repository</a></td>
+<td width="50%" valign="top"><h3>🌐 Personal Portfolio</h3><p>React-free · HTML, CSS, JavaScript · Theme &amp; language options</p><a href="https://raktimchattaraj.github.io/">↗ Portfolio</a></td>
+</tr>
+</table>
 
 ## 🏆 Achievements
 
-🥉 Third Rank — Institute HackerRank Event 2026
+🥉 **Third rank (team)** — Institute HackerRank event, December 2026. Project: Suraksha.
+
+<details>
+<summary>📜 Certificates</summary>
+
+Certificate images will be added when available.
+
+</details>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=raktimchattaraj&show_icons=true&theme=tokyonight"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=raktimchattaraj&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"><img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=raktimchattaraj&amp;show_icons=true&amp;theme=buefy&amp;hide_border=true"></picture> 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=raktimchattaraj&amp;theme=tokyonight&amp;hide_border=true"><img width="48%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=raktimchattaraj&amp;theme=default&amp;hide_border=true"></picture>
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=raktimchattaraj&theme=tokyonight"/>
-
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raktimchattaraj&layout=compact&theme=tokyonight"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=raktimchattaraj&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true"><img width="50%" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raktimchattaraj&amp;layout=compact&amp;theme=buefy&amp;hide_border=true"></picture>
 
 </div>
 
----
+## 📈 Contribution activity
 
-## 📈 Contribution Activity
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=raktimchattaraj&amp;theme=tokyo-night&amp;hide_border=true"><img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=raktimchattaraj&amp;theme=github-light&amp;hide_border=true"></picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raktimchattaraj&theme=tokyo-night"/>
+## 🐍 Contribution snake
+
+<a href="https://github.com/raktimchattaraj/raktimchattaraj/actions/workflows/snake.yml">Contribution animation workflow</a>
+
+<sub>GitHub statistics and visitor badges are provided by external services; actual counts may take time to update.</sub>
 
 ---
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+## 🤝 Let's connect
 
-**Keep Learning | Keep Coding | Keep Growing**
+<a href="https://raktimchattaraj.github.io/"><img alt="PORTFOLIO" src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a> <a href="./assets/Raktim_Chattaraj_Final_CV.pdf"><img alt="VIEW CV" src="https://img.shields.io/badge/VIEW_CV-DB2777?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white" /></a> <a href="https://raw.githubusercontent.com/raktimchattaraj/raktimchattaraj/main/assets/Raktim_Chattaraj_Final_CV.pdf"><img alt="DOWNLOAD CV" src="https://img.shields.io/badge/DOWNLOAD_CV-0D9488?style=for-the-badge&amp;logo=files&amp;logoColor=white" /></a> <a href="https://www.linkedin.com/in/raktim-chattaraj-6189923a9"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00d4ff&height=120&section=footer"/>
+**Thank you for visiting!**
+
+<img alt="Keep learning, keep coding, keep growing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=900&amp;color=0D9488&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Keep+learning;Keep+coding;Keep+growing">
 
 </div>
