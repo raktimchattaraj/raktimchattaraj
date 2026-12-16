@@ -107,11 +107,20 @@
 
 ## 📈 योगदान गतिविधि
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=raktimchattaraj&amp;theme=tokyo-night&amp;hide_border=true"><img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=raktimchattaraj&amp;theme=github-light&amp;hide_border=true"></picture>
+[GitHub का वास्तविक योगदान कैलेंडर देखें](https://github.com/raktimchattaraj#js-contribution-activity-description)
 
 ## 🐍 कंट्रीब्यूशन स्नेक
 
-<a href="https://github.com/raktimchattaraj/raktimchattaraj/actions/workflows/snake.yml">Contribution animation workflow</a>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raktimchattaraj/raktimchattaraj/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="Animated snake travels through my real GitHub contribution calendar" src="https://raw.githubusercontent.com/raktimchattaraj/raktimchattaraj/output/github-contribution-grid-snake.svg">
+</picture>
+
+<a href="https://github.com/raktimchattaraj/raktimchattaraj/actions/workflows/snake.yml">Animation updates daily · Workflow</a>
+
+</div>
 
 <sub>आँकड़े और विज़िटर बैज बाहरी सेवाओं से आते हैं; अपडेट में समय लग सकता है।</sub>
 
