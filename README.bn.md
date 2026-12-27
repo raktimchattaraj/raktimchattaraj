@@ -1,59 +1,67 @@
 
-<!-- ═══════════════════════════════════════ -->
-<!--          RAKTIM CHATTA RAJ              -->
-<!--           DIGITAL UNIVERSE              -->
-<!-- ═══════════════════════════════════════ -->
+<!-- ================================= -->
+<!-- RAKTIM CHATTA RAJ | ANIME EDITION -->
+<!-- ================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B16,45:101B35,100:38246A&height=230&section=header&text=RAKTIM%20CHATTA RAJ&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=15&descAlignY=62"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:3C096C,70:7B2CBF,100:C77DFF&height=230&section=header&text=RAKTIM%20CHATTA RAJ&fontSize=43&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=WELCOME%20TO%20MY%20DIGITAL%20WORLD&descAlignY=60&descSize=15"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=D8B4FE&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Raktim+%F0%9F%8C%B8;A+Dreamer+Behind+The+Screen;B.Tech+CSE+Student+%F0%9F%92%BB;Turning+Coffee+Into+Code+%E2%98%95;Creating+My+Own+Digital+Story+%E2%9C%A8"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=55D6FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Raktim+%F0%9F%91%8B;B.Tech+Computer+Science+Student;Exploring+Code+%26+Technology;Building+Things+That+Matter;Always+Learning.+Always+Creating." />
+<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="350"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/raktimchattaraj">
-<img src="https://img.shields.io/badge/GitHub-101828?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-1A1025?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/raktim-chattaraj-6189923a/">
-<img src="https://img.shields.io/badge/LinkedIn-101828?style=for-the-badge&logo=linkedin&logoColor=0A9CF5"/>
+<img src="https://img.shields.io/badge/LinkedIn-1A1025?style=for-the-badge&logo=linkedin&logoColor=0A9CF5"/>
 </a>
 <a href="https://www.instagram.com/_YOUR_INSTAGRAM_ID_/">
-<img src="https://img.shields.io/badge/Instagram-101828?style=for-the-badge&logo=instagram&logoColor=E879F9"/>
+<img src="https://img.shields.io/badge/Instagram-1A1025?style=for-the-badge&logo=instagram&logoColor=FF8ACB"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=raktimchattaraj&style=flat-square&color=6C63FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=raktimchattaraj&style=flat-square&color=9D4EDD&label=VISITORS"/>
 
 </div>
 
 ---
 
-## 01 / THE DEVELOPER
+<div align="center">
+
+# 🌙 A LITTLE ABOUT ME
+
+*「Every great journey begins with a single line of code.」*
+
+</div>
 
 <table>
 <tr>
 <td width="60%" valign="top">
 
-### Hi, I'm Raktim!
+### ✨ Hello, I'm Raktim!
 
-I'm a Computer Science and Engineering student passionate about technology, programming and building meaningful digital experiences.
+I'm a Computer Science and Engineering student who loves exploring technology, creating projects and learning new things.
 
-I believe every great product starts with curiosity, creativity and a willingness to learn.
+- 🎓 B.Tech CSE Student
+- 📍 Kolkata, India
+- 💻 Interested in Programming
+- 🌱 Currently learning and improving
+- 🚀 Building creative projects
+- 🎮 Anime & Technology Enthusiast
 
-- 🎓 B.Tech in Computer Science & Engineering
-- 📍 Kolkata, West Bengal, India
-- 💻 Exploring software development
-- 🚀 Learning by building real-world projects
-- 🌱 Growing one line of code at a time
+**My philosophy:** Dream big, stay curious, keep creating.
 
 </td>
-<td width="40%" align="center" valign="middle">
+<td width="40%" align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="100%"/>
 
 </td>
 </tr>
@@ -61,15 +69,15 @@ I believe every great product starts with curiosity, creativity and a willingnes
 
 ---
 
-## 02 / TECHNOLOGY STACK
+## 🎮 MY CODING INVENTORY
 
 <div align="center">
 
-### Languages & Development
+### ⚔️ Languages
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js&theme=dark"/>
 
-### Tools & Environment
+### 🛠️ Tools & Technologies
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,firebase&theme=dark"/>
 
@@ -77,78 +85,72 @@ I believe every great product starts with curiosity, creativity and a willingnes
 
 ---
 
-## 03 / SELECTED PROJECTS
+## 🌸 MY CREATIVE UNIVERSE
 
 <div align="center">
 
-<a href="https://github.com/raktimchattaraj">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raktimchattaraj&repo=suraksha&theme=transparent&hide_border=true"/>
-</a>
+<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="300"/>
+
+### Projects I'm Building
 
 </div>
 
-| Project | What it does |
-|:--|:--|
+| Project | Description |
+|---|---|
 | 🛡️ Suraksha | Digital Safety Companion |
-| 📰 Fake News Detector | News verification concept |
-| 🌐 Personal Portfolio | My personal digital space |
+| 📰 Fake News Detector | News Verification Platform |
+| 🌐 Personal Portfolio | My Digital Identity |
 
 ---
 
-## 04 / GITHUB ANALYTICS
+## 📊 MY GITHUB JOURNEY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raktimchattaraj&show_icons=true&hide_border=true&bg_color=080B16&title_color=55D6FF&icon_color=9B8CFF&text_color=C9D1D9&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raktimchattaraj&show_icons=true&theme=midnight-purple&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raktimchattaraj&layout=compact&hide_border=true&bg_color=080B16&title_color=55D6FF&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raktimchattaraj&layout=compact&theme=midnight-purple&hide_border=true"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=raktimchattaraj&hide_border=true&background=080B16&ring=55D6FF&fire=9B8CFF&currStreakLabel=55D6FF&sideLabels=C9D1D9&dates=888888"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=raktimchattaraj&theme=midnight-purple&hide_border=true"/>
 
 </div>
 
 ---
 
-## 05 / CONTRIBUTION JOURNEY
+## 🐍 MY CONTRIBUTION JOURNEY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raktimchattaraj&bg_color=080B16&color=55D6FF&line=8B7CFF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Coding%20Journey" width="100%"/>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
 
 ---
 
-## 06 / A LITTLE PHILOSOPHY
+## 💌 LET'S CONNECT
 
 <div align="center">
-
-### "First, solve the problem. Then, write the code."
-
-<br/>
-
-<sub>Curiosity is my fuel. Creativity is my direction.</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient"/>
-
-<br/>
-
-**LET'S BUILD SOMETHING EXTRAORDINARY.**
-
-<br/>
 
 <a href="https://github.com/raktimchattaraj">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-101828?style=for-the-badge&logo=github&logoColor=55D6FF"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-9D4EDD?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/raktim-chattaraj-6189923a/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://www.instagram.com/@_raktim_chattaraj/">
+<img src="https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38246A,50:101B35,100:080B16&height=110&section=footer"/>
+### 🌌 "Keep Dreaming. Keep Coding. Keep Growing."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:7B2CBF,100:C77DFF&height=130&section=footer"/>
 
 </div>
 
-<!-- END -->
+<!-- END OF ANIME README -->
